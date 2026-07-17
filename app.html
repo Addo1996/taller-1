@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Prueba de entorno</title>
+    <style>
+        body { font-family: Arial, sans-serif; background-color: #f4f4f4; text-align: center; }
+        h1 { color: teal; }
+        button { padding: 10px 20px; cursor: pointer; border: none; background-color: teal; color: white; border-radius: 5px; }
+        article { margin: 20px auto; padding: 10px; background-color: #e0f7fa; border-radius: 5px; }
+        pre { background-color: #f0f0f0; padding: 10px; border-radius: 5px;}
+        footer {margin-top: 20px; font-size: 0.9em; color:#178c9b}
+    </style>
+</head>
+<body>
+
+    <h1>Hola, soy HTML</h1>
+    <article>
+        <p>Este es un artículo dentro del documento.</p>
+    </article>
+    <pre>Este es un texto preformado</pre>
+    <p id="mensaje">Este texto cambiará con JavaScript.</p>
+    <button onclick="cambiarTexto()">Haz clic aqui</button>
+
+    <script>
+        function cambiarTexto() {
+            document.getElementById("mensaje").textContent = "JavaScript cambió este texto!";
+            document.body.style.backgroundColor = "lightyellow";
+        }
+    </script>
+    <footer>
+        <p>&copy; 2023 Mi sitio web</p>
+    </footer>
+</body>
+</html>

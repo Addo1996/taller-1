@@ -1,35 +1,270 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
-    <title>Prueba de entorno</title>
-    <style>
-        body { font-family: Arial, sans-serif; background-color: #f4f4f4; text-align: center; }
-        h1 { color: teal; }
-        button { padding: 10px 20px; cursor: pointer; border: none; background-color: teal; color: white; border-radius: 5px; }
-        article { margin: 20px auto; padding: 10px; background-color: #e0f7fa; border-radius: 5px; }
-        pre { background-color: #f0f0f0; padding: 10px; border-radius: 5px;}
-        footer {margin-top: 20px; font-size: 0.9em; color:#178c9b}
-    </style>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>One Piece - Los Sombrero de Paja</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="app.css">
 </head>
+
 <body>
 
-    <h1>Hola, soy HTML</h1>
-    <article>
-        <p>Este es un artículo dentro del documento.</p>
-    </article>
-    <pre>Este es un texto preformado</pre>
-    <p id="mensaje">Este texto cambiará con JavaScript.</p>
-    <button onclick="cambiarTexto()">Haz clic aqui</button>
+    <!-- ========================= -->
+    <!-- ENCABEZADO -->
+    <!-- ========================= -->
+    <header>
 
-    <script>
-        function cambiarTexto() {
-            document.getElementById("mensaje").textContent = "JavaScript cambió este texto!";
-            document.body.style.backgroundColor = "lightyellow";
-        }
-    </script>
+        <h1>🏴‍☠️ ONE PIECE 🏴‍☠️</h1>
+
+        <p>La gran aventura para encontrar el tesoro más grande del mundo.</p>
+
+        <nav>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#tripulacion">Tripulación</a></li>
+                <li><a href="#aventuras">Aventuras</a></li>
+                <li><a href="#personajes">Personajes</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <!-- ========================= -->
+    <!-- INICIO -->
+    <!-- ========================= -->
+
+    <section id="inicio">
+
+        <h2>Bienvenido al mundo de One Piece</h2>
+
+        <p>
+            Monkey D. Luffy y su tripulación viajan por la Grand Line buscando el
+            legendario tesoro conocido como One Piece para convertirse en el Rey de los Piratas.
+        </p>
+
+        <div class="imagen-principal">
+
+            <!-- Aquí colocaremos la imagen principal -->
+            <img src="imagenes/todos.png" alt="Imagen Principal">
+
+        </div>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- TRIPULACIÓN -->
+    <!-- ========================= -->
+
+    <section id="tripulacion">
+
+        <h2>Los Sombrero de Paja</h2>
+
+        <div class="contenedor-personajes">
+
+            <article class="personaje">
+
+                <img src="imagenes/luffy.png" alt="Monkey D. Luffy">
+
+                <h3>Monkey D. Luffy</h3>
+
+                <p>Capitán de los Sombrero de Paja.</p>
+
+            </article>
+
+            <article class="personaje">
+
+                <img src="imagenes/zoro.png" alt="Roronoa Zoro">
+
+                <h3>Roronoa Zoro</h3>
+
+                <p>Espadachín de tres katanas.</p>
+
+            </article>
+
+            <article class="personaje">
+
+                <img src="imagenes/nami.png" alt="Nami">
+
+                <h3>Nami</h3>
+
+                <p>Navegante de la tripulación.</p>
+
+            </article>
+
+            <article class="personaje">
+
+                <img src="imagenes/zanji.png" alt="Sanji">
+
+                <h3>Sanji</h3>
+
+                <p>Cocinero y experto en combate con piernas.</p>
+
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- AVENTURAS -->
+    <!-- ========================= -->
+
+    <section id="aventuras">
+
+        <h2>Grandes Aventuras</h2>
+
+        <div class="contenedor-arcos">
+
+            <article>
+
+                <h3>East Blue</h3>
+
+                <p>El inicio del viaje de Luffy.</p>
+
+            </article>
+
+            <article>
+
+                <h3>Arabasta</h3>
+
+                <p>La batalla contra Crocodile.</p>
+
+            </article>
+
+            <article>
+
+                <h3>Enies Lobby</h3>
+
+                <p>La misión para rescatar a Robin.</p>
+
+            </article>
+
+            <article>
+
+                <h3>Marineford</h3>
+
+                <p>La gran guerra entre piratas y marines.</p>
+
+            </article>
+
+            <article>
+
+                <h3>Wano</h3>
+
+                <p>La batalla contra Kaido.</p>
+
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- PERSONAJES -->
+    <!-- ========================= -->
+
+    <section id="personajes">
+
+        <h2>Personajes Favoritos</h2>
+
+        <table>
+
+            <thead>
+
+                <tr>
+
+                    <th>Personaje</th>
+                    <th>Rol</th>
+                    <th>Recompensa</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody>
+
+                <tr>
+
+                    <td>Luffy</td>
+                    <td>Capitán</td>
+                    <td>3,000,000,000 Berries</td>
+
+                </tr>
+
+                <tr>
+
+                    <td>Zoro</td>
+                    <td>Espadachín</td>
+                    <td>1,111,000,000 Berries</td>
+
+                </tr>
+
+                <tr>
+
+                    <td>Sanji</td>
+                    <td>Cocinero</td>
+                    <td>1,032,000,000 Berries</td>
+
+                </tr>
+
+                <tr>
+
+                    <td>Nami</td>
+                    <td>Navegante</td>
+                    <td>366,000,000 Berries</td>
+
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- CONTACTO -->
+    <!-- ========================= -->
+
+    <section id="contacto">
+
+        <h2>Únete a la Tripulación</h2>
+
+        <form>
+
+            <label>Nombre</label>
+
+            <input type="text">
+
+            <label>Correo</label>
+
+            <input type="email">
+
+            <label>¿Por qué quieres unirte?</label>
+
+            <textarea rows="5"></textarea>
+
+            <button type="submit">
+                Enviar
+            </button>
+
+        </form>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- PIE DE PÁGINA -->
+    <!-- ========================= -->
+
     <footer>
-        <p>&copy; 2023 Mi sitio web</p>
+
+        <p>© 2026 - One Piece Fan Page | Desarrollado por Addonys Herrera</p>
+
     </footer>
+
 </body>
+
 </html>

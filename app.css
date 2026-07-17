@@ -1,0 +1,642 @@
+/* =========================================
+   CONFIGURACIÓN GENERAL
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(
+        180deg,
+        #071b33 0%,
+        #0c3b62 45%,
+        #087f9c 100%
+    );
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+section {
+    padding: 80px 8%;
+}
+
+h1,
+h2,
+h3 {
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+h2 {
+    margin-bottom: 20px;
+    color: #ffd23f;
+    font-size: 2.3rem;
+    text-align: center;
+    text-shadow: 3px 3px 0 #7c1515;
+}
+
+.descripcion-seccion {
+    max-width: 750px;
+    margin: 0 auto 40px;
+    text-align: center;
+    font-size: 1.05rem;
+}
+
+
+/* =========================================
+   ENCABEZADO
+========================================= */
+
+.encabezado {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    padding: 18px 7%;
+    background-color: rgba(4, 22, 42, 0.96);
+    border-bottom: 4px solid #ffd23f;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.4);
+}
+
+.logo {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.logo h1 {
+    color: #ffd23f;
+    font-size: 2.2rem;
+    text-shadow:
+        3px 3px 0 #b31717,
+        5px 5px 8px rgba(0, 0, 0, 0.6);
+}
+
+.logo p {
+    color: #ffffff;
+    font-size: 0.95rem;
+}
+
+.menu ul {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    list-style: none;
+    flex-wrap: wrap;
+}
+
+.menu a {
+    display: block;
+    padding: 9px 16px;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    color: #10243a;
+    background-color: #ffd23f;
+    transform: translateY(-3px);
+}
+
+
+/* =========================================
+   SECCIÓN INICIO
+========================================= */
+
+.seccion-inicio {
+    min-height: 85vh;
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    align-items: center;
+    gap: 50px;
+    background:
+        radial-gradient(
+            circle at top left,
+            rgba(255, 210, 63, 0.25),
+            transparent 35%
+        ),
+        linear-gradient(
+            135deg,
+            rgba(5, 40, 75, 0.95),
+            rgba(12, 119, 148, 0.9)
+        );
+}
+
+.contenido-inicio h2 {
+    text-align: left;
+    font-size: 3rem;
+    line-height: 1.2;
+}
+
+.contenido-inicio p {
+    max-width: 600px;
+    margin-bottom: 30px;
+    font-size: 1.15rem;
+}
+
+.boton-principal {
+    display: inline-block;
+    padding: 13px 25px;
+    color: #ffffff;
+    background-color: #c51f1f;
+    border: 3px solid #ffd23f;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.boton-principal:hover {
+    color: #10243a;
+    background-color: #ffd23f;
+    transform: scale(1.06);
+}
+
+
+/* Imagen principal más grande y horizontal */
+
+.imagen-principal,
+.imagen-inicio {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.imagen-principal img,
+.imagen-inicio img {
+    width: 100%;
+    max-width: 720px;
+    height: 430px;
+    object-fit: contain;
+    filter: drop-shadow(0 15px 15px rgba(0, 0, 0, 0.55));
+    animation: flotar 4s ease-in-out infinite;
+}
+
+@keyframes flotar {
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-15px);
+    }
+}
+
+
+/* =========================================
+   SECCIÓN HISTORIA
+========================================= */
+
+.seccion-historia {
+    background-color: rgba(3, 24, 45, 0.92);
+}
+
+.contenido-historia {
+    max-width: 1150px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 420px 1fr;
+    align-items: center;
+    gap: 45px;
+}
+
+.imagen-historia {
+    min-height: 320px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(255, 255, 255, 0.08);
+    border: 3px dashed #ffd23f;
+    border-radius: 25px;
+}
+
+.imagen-historia img {
+    width: 100%;
+    max-width: 390px;
+    height: 310px;
+    object-fit: contain;
+}
+
+.texto-historia {
+    padding: 30px;
+    background-color: rgba(255, 255, 255, 0.08);
+    border-left: 7px solid #c51f1f;
+    border-radius: 15px;
+}
+
+.texto-historia h3 {
+    margin-bottom: 15px;
+    color: #ffd23f;
+    font-size: 1.6rem;
+}
+
+.texto-historia p {
+    margin-bottom: 13px;
+}
+
+
+/* =========================================
+   PERSONAJES
+========================================= */
+
+.seccion-personajes {
+    background:
+        linear-gradient(
+            rgba(8, 74, 106, 0.94),
+            rgba(5, 38, 68, 0.97)
+        );
+}
+
+.contenedor-personajes {
+    max-width: 1250px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.tarjeta-personaje {
+    overflow: hidden;
+    position: relative;
+    background: linear-gradient(
+        145deg,
+        rgba(255, 255, 255, 0.16),
+        rgba(255, 255, 255, 0.06)
+    );
+    border: 2px solid rgba(255, 210, 63, 0.65);
+    border-radius: 22px;
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.35);
+    transition: transform 0.35s, box-shadow 0.35s;
+}
+
+.tarjeta-personaje:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 20px 35px rgba(0, 0, 0, 0.5);
+}
+
+.imagen-personaje {
+    height: 340px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    overflow: hidden;
+    background:
+        radial-gradient(
+            circle,
+            rgba(255, 210, 63, 0.28),
+            rgba(9, 50, 82, 0.9)
+        );
+}
+
+.imagen-personaje img {
+    object-fit: contain;
+    object-position: center bottom;
+    filter: drop-shadow(0 8px 8px rgba(0, 0, 0, 0.5));
+    transition: transform 0.35s;
+}
+
+.tarjeta-personaje:hover .imagen-personaje img {
+    transform: scale(1.07);
+}
+
+
+/* =========================================
+   TAMAÑOS DIFERENTES PARA CADA PERSONAJE
+========================================= */
+
+/* Luffy */
+
+.imagen-personaje img[src*="luffy"] {
+    width: 260px;
+    height: 330px;
+}
+
+/* Zoro */
+
+.imagen-personaje img[src*="zoro"] {
+    width: 285px;
+    height: 325px;
+}
+
+/* Nami */
+
+.imagen-personaje img[src*="nami"] {
+    width: 235px;
+    height: 315px;
+}
+
+/* Usopp */
+
+.imagen-personaje img[src*="usoop"] {
+    width: 270px;
+    height: 310px;
+}
+
+/* Sanji: tu archivo aparece como zanji.png */
+
+.imagen-personaje img[src*="zanji"] {
+    width: 245px;
+    height: 325px;
+}
+
+/* Robin */
+
+.imagen-personaje img[src*="robin"] {
+    width: 225px;
+    height: 320px;
+}
+
+/* Brook es más alto y delgado */
+
+.imagen-personaje img[src*="brook"] {
+    width: 210px;
+    height: 335px;
+}
+
+.informacion-personaje {
+    min-height: 220px;
+    padding: 24px;
+    text-align: center;
+}
+
+.informacion-personaje h3 {
+    margin-bottom: 5px;
+    color: #ffd23f;
+    font-size: 1.45rem;
+}
+
+.rol-personaje {
+    display: inline-block;
+    margin-bottom: 15px;
+    padding: 4px 14px;
+    color: #ffffff;
+    background-color: #c51f1f;
+    border-radius: 15px;
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+
+/* =========================================
+   AVENTURAS
+========================================= */
+
+.seccion-aventuras {
+    background-color: #061d36;
+}
+
+.contenedor-aventuras {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.tarjeta-aventura {
+    overflow: hidden;
+    background-color: #ffffff;
+    color: #1b2b3a;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+    transition: 0.3s;
+}
+
+.tarjeta-aventura:hover {
+    transform: translateY(-10px);
+}
+
+.imagen-aventura {
+    height: 230px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #ffd23f;
+    background:
+        linear-gradient(
+            135deg,
+            #0b587b,
+            #0aa3b8
+        );
+    font-weight: bold;
+}
+
+.imagen-aventura img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.contenido-aventura {
+    padding: 24px;
+}
+
+.contenido-aventura h3 {
+    margin-bottom: 10px;
+    color: #b51d1d;
+}
+
+
+/* =========================================
+   FORMULARIO
+========================================= */
+
+.seccion-contacto {
+    background:
+        radial-gradient(
+            circle at center,
+            rgba(255, 210, 63, 0.16),
+            transparent 50%
+        ),
+        #073958;
+    text-align: center;
+}
+
+.seccion-contacto > p {
+    margin-bottom: 30px;
+}
+
+.formulario-contacto {
+    max-width: 700px;
+    margin: auto;
+    padding: 35px;
+    background-color: rgba(3, 21, 39, 0.87);
+    border: 2px solid #ffd23f;
+    border-radius: 20px;
+    text-align: left;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4);
+}
+
+.grupo-formulario {
+    margin-bottom: 20px;
+}
+
+.grupo-formulario label {
+    display: block;
+    margin-bottom: 7px;
+    color: #ffd23f;
+    font-weight: bold;
+}
+
+.grupo-formulario input,
+.grupo-formulario select,
+.grupo-formulario textarea {
+    width: 100%;
+    padding: 12px 14px;
+    color: #172431;
+    background-color: #ffffff;
+    border: 2px solid transparent;
+    border-radius: 10px;
+    outline: none;
+    font-family: inherit;
+    font-size: 1rem;
+}
+
+.grupo-formulario input:focus,
+.grupo-formulario select:focus,
+.grupo-formulario textarea:focus {
+    border-color: #ffd23f;
+    box-shadow: 0 0 10px rgba(255, 210, 63, 0.4);
+}
+
+.grupo-formulario textarea {
+    resize: vertical;
+}
+
+.boton-formulario {
+    width: 100%;
+    padding: 13px;
+    color: #ffffff;
+    background-color: #c51f1f;
+    border: 2px solid #ffd23f;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 1rem;
+    transition: 0.3s;
+}
+
+.boton-formulario:hover {
+    color: #14283c;
+    background-color: #ffd23f;
+}
+
+
+/* =========================================
+   PIE DE PÁGINA
+========================================= */
+
+.pie-pagina {
+    padding: 35px 20px;
+    background-color: #020e1b;
+    border-top: 4px solid #ffd23f;
+    text-align: center;
+}
+
+.pie-pagina h3 {
+    margin-bottom: 8px;
+    color: #ffd23f;
+}
+
+.pie-pagina p {
+    margin: 4px 0;
+    color: #d5e8f1;
+}
+
+
+/* =========================================
+   DISEÑO RESPONSIVE
+========================================= */
+
+@media (max-width: 1000px) {
+
+    .seccion-inicio {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .contenido-inicio h2 {
+        text-align: center;
+    }
+
+    .contenido-inicio p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .contenido-historia {
+        grid-template-columns: 1fr;
+    }
+
+    .contenedor-personajes {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .contenedor-aventuras {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+@media (max-width: 650px) {
+
+    section {
+        padding: 60px 5%;
+    }
+
+    .encabezado {
+        position: relative;
+    }
+
+    .logo h1 {
+        font-size: 1.7rem;
+    }
+
+    .menu ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 5px;
+    }
+
+    .menu a {
+        width: 190px;
+        text-align: center;
+    }
+
+    .contenido-inicio h2 {
+        font-size: 2.2rem;
+    }
+
+    .imagen-principal img,
+    .imagen-inicio img {
+        height: 280px;
+    }
+
+    .contenedor-personajes,
+    .contenedor-aventuras {
+        grid-template-columns: 1fr;
+    }
+
+    .imagen-personaje {
+        height: 320px;
+    }
+
+    .formulario-contacto {
+        padding: 25px 18px;
+    }
+}
